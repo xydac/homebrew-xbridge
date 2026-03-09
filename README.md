@@ -6,11 +6,5 @@ Homebrew tap for [xbridge](https://github.com/xydac/xbridge) — a zero-config b
 
 ```bash
 brew tap xydac/xbridge
-brew install xbridge
-```
-
-## Install from HEAD (latest main)
-
-```bash
-brew install --HEAD xydac/xbridge/xbridge
+brew install --cask xbridge
 ```
